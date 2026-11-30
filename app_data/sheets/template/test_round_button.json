@@ -27,7 +27,7 @@
         }
       ],
       "parameter_list": {
-        "icon_src": "arrow-back"
+        "icon_asset": "arrow-back"
       },
       "_nested_name": "round_icon"
     },
@@ -44,38 +44,28 @@
       "type": "round_button",
       "name": "round_asset_icon",
       "parameter_list": {
-        "icon_src": "images/test_icon.svg",
+        "icon_asset": "images/test_icon.svg",
         "text": "Start"
       },
       "_nested_name": "round_asset_icon"
     },
     {
       "type": "round_button",
-      "name": "round_variant",
+      "name": "round_secondary",
       "parameter_list": {
-        "icon_src": "help",
-        "variant": "navigation, no-background"
+        "icon_asset": "help",
+        "variant": "secondary"
       },
-      "_nested_name": "round_variant"
+      "_nested_name": "round_secondary"
     },
     {
       "type": "round_button",
-      "name": "round_style",
+      "name": "round_no_background",
       "parameter_list": {
-        "icon_src": "close",
-        "style": "orange"
+        "icon_asset": "help",
+        "variant": "no_background"
       },
-      "_nested_name": "round_style"
-    },
-    {
-      "type": "round_button",
-      "name": "round_home_screen",
-      "parameter_list": {
-        "icon_src": "help",
-        "style": "home_screen yellow",
-        "text": "Home"
-      },
-      "_nested_name": "round_home_screen"
+      "_nested_name": "round_no_background"
     },
     {
       "type": "round_button",
@@ -92,7 +82,7 @@
         }
       ],
       "parameter_list": {
-        "icon_src": "close",
+        "icon_asset": "close",
         "disabled": "true"
       },
       "_nested_name": "round_disabled"
@@ -137,7 +127,7 @@
             }
           ],
           "parameter_list": {
-            "icon_src": "add"
+            "icon_asset": "add"
           },
           "_nested_name": "parent_button.child_round_button"
         }
@@ -173,8 +163,8 @@
           "type": "round_button",
           "name": "round_back",
           "parameter_list": {
-            "icon_src": "chevron-back",
-            "variant": "navigation"
+            "icon_asset": "chevron-back",
+            "variant": "secondary"
           },
           "_nested_name": "round_group.round_back"
         },
@@ -182,8 +172,8 @@
           "type": "round_button",
           "name": "round_help",
           "parameter_list": {
-            "icon_src": "help",
-            "variant": "navigation"
+            "icon_asset": "help",
+            "variant": "secondary"
           },
           "_nested_name": "round_group.round_help"
         },
@@ -191,8 +181,8 @@
           "type": "round_button",
           "name": "round_forward",
           "parameter_list": {
-            "icon_src": "chevron-forward",
-            "variant": "navigation"
+            "icon_asset": "chevron-forward",
+            "variant": "secondary"
           },
           "_nested_name": "round_group.round_forward"
         }
@@ -203,7 +193,7 @@
       "type": "round_button",
       "name": "round_hidden",
       "parameter_list": {
-        "icon_src": "close"
+        "icon_asset": "close"
       },
       "condition": false,
       "_nested_name": "round_hidden"

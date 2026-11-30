@@ -11,7 +11,7 @@
       "type": "round_button",
       "name": "round_icon",
       "action_list": "click | set_local: round_click_value: Clicked!",
-      "parameter_list": "icon_src: arrow-back"
+      "parameter_list": "icon_asset: arrow-back"
     },
     {
       "type": "text",
@@ -21,28 +21,23 @@
     {
       "type": "round_button",
       "name": "round_asset_icon",
-      "parameter_list": "icon_src: images/test_icon.svg; text: Start"
+      "parameter_list": "icon_asset: images/test_icon.svg; text: Start"
     },
     {
       "type": "round_button",
-      "name": "round_variant",
-      "parameter_list": "icon_src: help; variant: navigation, no-background"
+      "name": "round_secondary",
+      "parameter_list": "icon_asset: help; variant: secondary"
     },
     {
       "type": "round_button",
-      "name": "round_style",
-      "parameter_list": "icon_src: close; style: orange"
-    },
-    {
-      "type": "round_button",
-      "name": "round_home_screen",
-      "parameter_list": "icon_src: help; style: home_screen yellow; text: Home"
+      "name": "round_no_background",
+      "parameter_list": "icon_asset: help; variant: no_background"
     },
     {
       "type": "round_button",
       "name": "round_disabled",
       "action_list": "click | set_local: disabled_click_value: Clicked!",
-      "parameter_list": "icon_src: close; disabled: true"
+      "parameter_list": "icon_asset: close; disabled: true"
     },
     {
       "type": "text",
@@ -59,7 +54,7 @@
       "type": "round_button",
       "name": "child_round_button",
       "action_list": "click | set_local: child_click_value: Clicked!",
-      "parameter_list": "icon_src: add"
+      "parameter_list": "icon_asset: add"
     },
     {
       "type": "end_button"
@@ -82,17 +77,17 @@
     {
       "type": "round_button",
       "name": "round_back",
-      "parameter_list": "icon_src: chevron-back; variant: navigation"
+      "parameter_list": "icon_asset: chevron-back; variant: secondary"
     },
     {
       "type": "round_button",
       "name": "round_help",
-      "parameter_list": "icon_src: help; variant: navigation"
+      "parameter_list": "icon_asset: help; variant: secondary"
     },
     {
       "type": "round_button",
       "name": "round_forward",
-      "parameter_list": "icon_src: chevron-forward; variant: navigation"
+      "parameter_list": "icon_asset: chevron-forward; variant: secondary"
     },
     {
       "type": "end_display_group"
@@ -100,7 +95,7 @@
     {
       "type": "round_button",
       "name": "round_hidden",
-      "parameter_list": "icon_src: close",
+      "parameter_list": "icon_asset: close",
       "condition": false
     }
   ]
