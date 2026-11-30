@@ -281,6 +281,15 @@
         "url": "https://docs.google.com/spreadsheets/d/1HE11xkQtlkpErt1Oc2C5NkgErdlz3zSgXij1Jio5nkw"
       }
     },
+    "test_lottie_animation": {
+      "flow_type": "template",
+      "flow_name": "test_lottie_animation",
+      "_source": {
+        "name": "15StZK4ejasGm2ce5c2aULwROnOP_zBsQ",
+        "path": "components/lottie_animation.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/1qsSvf-F3MdW5LT0KJMxniUtuzwDNgVTmBku-0f9Im4M"
+      }
+    },
     "test_nav": {
       "flow_type": "template",
       "flow_name": "test_nav",
@@ -387,6 +396,15 @@
         "name": "15StZK4ejasGm2ce5c2aULwROnOP_zBsQ",
         "path": "components/radio-list.xlsx",
         "url": "https://docs.google.com/spreadsheets/d/1TACKnA_GL51sGG3gGINGkVGPDDcwO9sy8QjEjKOIy-c"
+      }
+    },
+    "test_round_button": {
+      "flow_type": "template",
+      "flow_name": "test_round_button",
+      "_source": {
+        "name": "15StZK4ejasGm2ce5c2aULwROnOP_zBsQ",
+        "path": "components/round_button.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/17jUedDGeILdw6oDMlPwbOri9sNwoqpel-6PU0VGP9KE"
       }
     },
     "test_row_names": {

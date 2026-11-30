@@ -1,0 +1,149 @@
+{
+  "flow_type": "template",
+  "flow_name": "test_lottie_animation",
+  "status": "released",
+  "rows": [
+    {
+      "type": "text",
+      "value": "# Lottie animation",
+      "_translations": {
+        "value": {}
+      },
+      "name": "text_2",
+      "_nested_name": "text_2"
+    },
+    {
+      "type": "lottie_animation",
+      "name": "lottie_basic",
+      "value": "lottie/test_lottie.json",
+      "_translations": {
+        "value": {}
+      },
+      "_nested_name": "lottie_basic"
+    },
+    {
+      "type": "lottie_animation",
+      "name": "lottie_no_loop",
+      "value": "lottie/test_lottie.json",
+      "_translations": {
+        "value": {}
+      },
+      "parameter_list": {
+        "loop": "false"
+      },
+      "_nested_name": "lottie_no_loop"
+    },
+    {
+      "type": "set_variable",
+      "name": "lottie_asset",
+      "value": "lottie/test_lottie.json",
+      "_translations": {
+        "value": {}
+      },
+      "_nested_name": "lottie_asset"
+    },
+    {
+      "type": "lottie_animation",
+      "name": "lottie_dynamic",
+      "value": "@local.lottie_asset",
+      "_translations": {
+        "value": {}
+      },
+      "_nested_name": "lottie_dynamic",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@local.lottie_asset",
+            "matchedExpression": "@local.lottie_asset",
+            "type": "local",
+            "fieldName": "lottie_asset"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@local.lottie_asset": [
+          "value"
+        ]
+      }
+    },
+    {
+      "type": "lottie_animation",
+      "name": "lottie_max_width",
+      "value": "lottie/test_lottie.json",
+      "_translations": {
+        "value": {}
+      },
+      "style_list": [
+        "max-width: 120px"
+      ],
+      "_nested_name": "lottie_max_width"
+    },
+    {
+      "type": "lottie_animation",
+      "name": "lottie_unset",
+      "value": "@local.not_set",
+      "_translations": {
+        "value": {}
+      },
+      "_nested_name": "lottie_unset",
+      "_dynamicFields": {
+        "value": [
+          {
+            "fullExpression": "@local.not_set",
+            "matchedExpression": "@local.not_set",
+            "type": "local",
+            "fieldName": "not_set"
+          }
+        ]
+      },
+      "_dynamicDependencies": {
+        "@local.not_set": [
+          "value"
+        ]
+      }
+    },
+    {
+      "type": "lottie_animation",
+      "name": "lottie_hidden",
+      "value": "lottie/test_lottie.json",
+      "_translations": {
+        "value": {}
+      },
+      "condition": false,
+      "_nested_name": "lottie_hidden"
+    },
+    {
+      "type": "display_group",
+      "name": "lottie_group",
+      "parameter_list": {
+        "child_sizing": "equal"
+      },
+      "rows": [
+        {
+          "type": "lottie_animation",
+          "name": "lottie_in_group",
+          "value": "lottie/test_lottie.json",
+          "_translations": {
+            "value": {}
+          },
+          "_nested_name": "lottie_group.lottie_in_group"
+        },
+        {
+          "type": "text",
+          "name": "lottie_group_text",
+          "value": "Text beside the animation",
+          "_translations": {
+            "value": {}
+          },
+          "_nested_name": "lottie_group.lottie_group_text"
+        }
+      ],
+      "_nested_name": "lottie_group"
+    }
+  ],
+  "_source": {
+    "name": "15StZK4ejasGm2ce5c2aULwROnOP_zBsQ",
+    "path": "components/lottie_animation.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1qsSvf-F3MdW5LT0KJMxniUtuzwDNgVTmBku-0f9Im4M"
+  }
+}

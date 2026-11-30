@@ -3,6 +3,14 @@
     "md5Checksum": "8ed1f2802b37a7a11382ebabcdd9dfd0",
     "size_kb": 527.3
   },
+  "images/test_icon.svg": {
+    "md5Checksum": "972e2247999c8b6197af005ddde47e5e",
+    "size_kb": 0.1
+  },
+  "lottie/test_lottie.json": {
+    "md5Checksum": "ac4ae41aa006af289393dbba44d213a2",
+    "size_kb": 0.9
+  },
   "video/test_video.mp4": {
     "md5Checksum": "a4dee075545ecb4e250dc3152c4df921",
     "size_kb": 26

@@ -1,0 +1,107 @@
+{
+  "flow_type": "template",
+  "flow_name": "test_round_button",
+  "status": "released",
+  "rows": [
+    {
+      "type": "text",
+      "value": "# Round button"
+    },
+    {
+      "type": "round_button",
+      "name": "round_icon",
+      "action_list": "click | set_local: round_click_value: Clicked!",
+      "parameter_list": "icon_src: arrow-back"
+    },
+    {
+      "type": "text",
+      "name": "round_click_value",
+      "value": "Not clicked yet"
+    },
+    {
+      "type": "round_button",
+      "name": "round_asset_icon",
+      "parameter_list": "icon_src: images/test_icon.svg; text: Start"
+    },
+    {
+      "type": "round_button",
+      "name": "round_variant",
+      "parameter_list": "icon_src: help; variant: navigation, no-background"
+    },
+    {
+      "type": "round_button",
+      "name": "round_style",
+      "parameter_list": "icon_src: close; style: orange"
+    },
+    {
+      "type": "round_button",
+      "name": "round_home_screen",
+      "parameter_list": "icon_src: help; style: home_screen yellow; text: Home"
+    },
+    {
+      "type": "round_button",
+      "name": "round_disabled",
+      "action_list": "click | set_local: disabled_click_value: Clicked!",
+      "parameter_list": "icon_src: close; disabled: true"
+    },
+    {
+      "type": "text",
+      "name": "disabled_click_value",
+      "value": "Not clicked yet"
+    },
+    {
+      "type": "begin_button",
+      "name": "parent_button",
+      "value": "Parent button",
+      "action_list": "click | set_local: parent_click_value: Clicked!"
+    },
+    {
+      "type": "round_button",
+      "name": "child_round_button",
+      "action_list": "click | set_local: child_click_value: Clicked!",
+      "parameter_list": "icon_src: add"
+    },
+    {
+      "type": "end_button"
+    },
+    {
+      "type": "text",
+      "name": "parent_click_value",
+      "value": "Not clicked yet"
+    },
+    {
+      "type": "text",
+      "name": "child_click_value",
+      "value": "Not clicked yet"
+    },
+    {
+      "type": "begin_display_group",
+      "name": "round_group",
+      "parameter_list": "gap: 8px"
+    },
+    {
+      "type": "round_button",
+      "name": "round_back",
+      "parameter_list": "icon_src: chevron-back; variant: navigation"
+    },
+    {
+      "type": "round_button",
+      "name": "round_help",
+      "parameter_list": "icon_src: help; variant: navigation"
+    },
+    {
+      "type": "round_button",
+      "name": "round_forward",
+      "parameter_list": "icon_src: chevron-forward; variant: navigation"
+    },
+    {
+      "type": "end_display_group"
+    },
+    {
+      "type": "round_button",
+      "name": "round_hidden",
+      "parameter_list": "icon_src: close",
+      "condition": false
+    }
+  ]
+}

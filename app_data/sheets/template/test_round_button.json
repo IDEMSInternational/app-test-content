@@ -1,0 +1,217 @@
+{
+  "flow_type": "template",
+  "flow_name": "test_round_button",
+  "status": "released",
+  "rows": [
+    {
+      "type": "text",
+      "value": "# Round button",
+      "_translations": {
+        "value": {}
+      },
+      "name": "text_2",
+      "_nested_name": "text_2"
+    },
+    {
+      "type": "round_button",
+      "name": "round_icon",
+      "action_list": [
+        {
+          "trigger": "click",
+          "action_id": "set_local",
+          "args": [
+            "round_click_value",
+            "Clicked!"
+          ],
+          "_raw": "click | set_local: round_click_value: Clicked!"
+        }
+      ],
+      "parameter_list": {
+        "icon_src": "arrow-back"
+      },
+      "_nested_name": "round_icon"
+    },
+    {
+      "type": "text",
+      "name": "round_click_value",
+      "value": "Not clicked yet",
+      "_translations": {
+        "value": {}
+      },
+      "_nested_name": "round_click_value"
+    },
+    {
+      "type": "round_button",
+      "name": "round_asset_icon",
+      "parameter_list": {
+        "icon_src": "images/test_icon.svg",
+        "text": "Start"
+      },
+      "_nested_name": "round_asset_icon"
+    },
+    {
+      "type": "round_button",
+      "name": "round_variant",
+      "parameter_list": {
+        "icon_src": "help",
+        "variant": "navigation, no-background"
+      },
+      "_nested_name": "round_variant"
+    },
+    {
+      "type": "round_button",
+      "name": "round_style",
+      "parameter_list": {
+        "icon_src": "close",
+        "style": "orange"
+      },
+      "_nested_name": "round_style"
+    },
+    {
+      "type": "round_button",
+      "name": "round_home_screen",
+      "parameter_list": {
+        "icon_src": "help",
+        "style": "home_screen yellow",
+        "text": "Home"
+      },
+      "_nested_name": "round_home_screen"
+    },
+    {
+      "type": "round_button",
+      "name": "round_disabled",
+      "action_list": [
+        {
+          "trigger": "click",
+          "action_id": "set_local",
+          "args": [
+            "disabled_click_value",
+            "Clicked!"
+          ],
+          "_raw": "click | set_local: disabled_click_value: Clicked!"
+        }
+      ],
+      "parameter_list": {
+        "icon_src": "close",
+        "disabled": "true"
+      },
+      "_nested_name": "round_disabled"
+    },
+    {
+      "type": "text",
+      "name": "disabled_click_value",
+      "value": "Not clicked yet",
+      "_translations": {
+        "value": {}
+      },
+      "_nested_name": "disabled_click_value"
+    },
+    {
+      "type": "button",
+      "name": "parent_button",
+      "value": "Parent button",
+      "action_list": [
+        {
+          "trigger": "click",
+          "action_id": "set_local",
+          "args": [
+            "parent_click_value",
+            "Clicked!"
+          ],
+          "_raw": "click | set_local: parent_click_value: Clicked!"
+        }
+      ],
+      "rows": [
+        {
+          "type": "round_button",
+          "name": "child_round_button",
+          "action_list": [
+            {
+              "trigger": "click",
+              "action_id": "set_local",
+              "args": [
+                "child_click_value",
+                "Clicked!"
+              ],
+              "_raw": "click | set_local: child_click_value: Clicked!"
+            }
+          ],
+          "parameter_list": {
+            "icon_src": "add"
+          },
+          "_nested_name": "parent_button.child_round_button"
+        }
+      ],
+      "_nested_name": "parent_button"
+    },
+    {
+      "type": "text",
+      "name": "parent_click_value",
+      "value": "Not clicked yet",
+      "_translations": {
+        "value": {}
+      },
+      "_nested_name": "parent_click_value"
+    },
+    {
+      "type": "text",
+      "name": "child_click_value",
+      "value": "Not clicked yet",
+      "_translations": {
+        "value": {}
+      },
+      "_nested_name": "child_click_value"
+    },
+    {
+      "type": "display_group",
+      "name": "round_group",
+      "parameter_list": {
+        "gap": "8px"
+      },
+      "rows": [
+        {
+          "type": "round_button",
+          "name": "round_back",
+          "parameter_list": {
+            "icon_src": "chevron-back",
+            "variant": "navigation"
+          },
+          "_nested_name": "round_group.round_back"
+        },
+        {
+          "type": "round_button",
+          "name": "round_help",
+          "parameter_list": {
+            "icon_src": "help",
+            "variant": "navigation"
+          },
+          "_nested_name": "round_group.round_help"
+        },
+        {
+          "type": "round_button",
+          "name": "round_forward",
+          "parameter_list": {
+            "icon_src": "chevron-forward",
+            "variant": "navigation"
+          },
+          "_nested_name": "round_group.round_forward"
+        }
+      ],
+      "_nested_name": "round_group"
+    },
+    {
+      "type": "round_button",
+      "name": "round_hidden",
+      "parameter_list": {
+        "icon_src": "close"
+      },
+      "condition": false,
+      "_nested_name": "round_hidden"
+    }
+  ],
+  "_source": {
+    "name": "15StZK4ejasGm2ce5c2aULwROnOP_zBsQ",
+    "path": "components/round_button.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/17jUedDGeILdw6oDMlPwbOri9sNwoqpel-6PU0VGP9KE"
+  }
+}
