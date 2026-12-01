@@ -16,7 +16,7 @@
       "type": "video",
       "name": "video_subtitles",
       "value": "video/test_video.mp4",
-      "parameter_list": "subtitles_src: video/test_video.vtt"
+      "parameter_list": "subtitles_asset: video/test_video.vtt"
     },
     {
       "type": "begin_display_group",

@@ -29,7 +29,7 @@
         "value": {}
       },
       "parameter_list": {
-        "subtitles_src": "video/test_video.vtt"
+        "subtitles_asset": "video/test_video.vtt"
       },
       "_nested_name": "video_subtitles"
     },
