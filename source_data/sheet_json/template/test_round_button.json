@@ -1,0 +1,102 @@
+{
+  "flow_type": "template",
+  "flow_name": "test_round_button",
+  "status": "released",
+  "rows": [
+    {
+      "type": "text",
+      "value": "# Round button"
+    },
+    {
+      "type": "round_button",
+      "name": "round_icon",
+      "action_list": "click | set_local: round_click_value: Clicked!",
+      "parameter_list": "icon_asset: arrow-back"
+    },
+    {
+      "type": "text",
+      "name": "round_click_value",
+      "value": "Not clicked yet"
+    },
+    {
+      "type": "round_button",
+      "name": "round_asset_icon",
+      "parameter_list": "icon_asset: images/test_icon.svg; text: Start"
+    },
+    {
+      "type": "round_button",
+      "name": "round_secondary",
+      "parameter_list": "icon_asset: help; variant: secondary"
+    },
+    {
+      "type": "round_button",
+      "name": "round_no_background",
+      "parameter_list": "icon_asset: help; variant: no_background"
+    },
+    {
+      "type": "round_button",
+      "name": "round_disabled",
+      "action_list": "click | set_local: disabled_click_value: Clicked!",
+      "parameter_list": "icon_asset: close; disabled: true"
+    },
+    {
+      "type": "text",
+      "name": "disabled_click_value",
+      "value": "Not clicked yet"
+    },
+    {
+      "type": "begin_button",
+      "name": "parent_button",
+      "value": "Parent button",
+      "action_list": "click | set_local: parent_click_value: Clicked!"
+    },
+    {
+      "type": "round_button",
+      "name": "child_round_button",
+      "action_list": "click | set_local: child_click_value: Clicked!",
+      "parameter_list": "icon_asset: add"
+    },
+    {
+      "type": "end_button"
+    },
+    {
+      "type": "text",
+      "name": "parent_click_value",
+      "value": "Not clicked yet"
+    },
+    {
+      "type": "text",
+      "name": "child_click_value",
+      "value": "Not clicked yet"
+    },
+    {
+      "type": "begin_display_group",
+      "name": "round_group",
+      "parameter_list": "gap: 8px"
+    },
+    {
+      "type": "round_button",
+      "name": "round_back",
+      "parameter_list": "icon_asset: chevron-back; variant: secondary"
+    },
+    {
+      "type": "round_button",
+      "name": "round_help",
+      "parameter_list": "icon_asset: help; variant: secondary"
+    },
+    {
+      "type": "round_button",
+      "name": "round_forward",
+      "parameter_list": "icon_asset: chevron-forward; variant: secondary"
+    },
+    {
+      "type": "end_display_group"
+    },
+    {
+      "type": "round_button",
+      "name": "round_hidden",
+      "parameter_list": "icon_asset: close",
+      "condition": false
+    }
+  ]
+}

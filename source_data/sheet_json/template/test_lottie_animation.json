@@ -1,0 +1,67 @@
+{
+  "flow_type": "template",
+  "flow_name": "test_lottie_animation",
+  "status": "released",
+  "rows": [
+    {
+      "type": "text",
+      "value": "# Lottie animation"
+    },
+    {
+      "type": "lottie_animation",
+      "name": "lottie_basic",
+      "value": "lottie/test_lottie.json"
+    },
+    {
+      "type": "lottie_animation",
+      "name": "lottie_no_loop",
+      "value": "lottie/test_lottie.json",
+      "parameter_list": "loop: false"
+    },
+    {
+      "type": "set_variable",
+      "name": "lottie_asset",
+      "value": "lottie/test_lottie.json"
+    },
+    {
+      "type": "lottie_animation",
+      "name": "lottie_dynamic",
+      "value": "@local.lottie_asset"
+    },
+    {
+      "type": "lottie_animation",
+      "name": "lottie_max_width",
+      "value": "lottie/test_lottie.json",
+      "style_list": "max-width: 120px"
+    },
+    {
+      "type": "lottie_animation",
+      "name": "lottie_unset",
+      "value": "@local.not_set"
+    },
+    {
+      "type": "lottie_animation",
+      "name": "lottie_hidden",
+      "value": "lottie/test_lottie.json",
+      "condition": false
+    },
+    {
+      "type": "begin_display_group",
+      "name": "lottie_group",
+      "parameter_list": "child_sizing: equal"
+    },
+    {
+      "type": "lottie_animation",
+      "name": "lottie_in_group",
+      "value": "lottie/test_lottie.json"
+    },
+    {
+      "type": "text",
+      "name": "lottie_group_text",
+      "value": "Text beside the animation"
+    },
+    {
+      "type": "end_display_group"
+    }
+  ]
+}
