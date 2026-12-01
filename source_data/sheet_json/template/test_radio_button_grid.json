@@ -9,13 +9,13 @@
     },
     {
       "name": "gridOptions",
-      "value": "name: option_1 | text: Option 1; name: option_2 | text: Option 2; name: option_3 | text: Option 3",
+      "value": "key: option_1 | value: Option 1; key: option_2 | value: Option 2; key: option_3 | value: Option 3",
       "parameter_list": "value_type: list"
     },
     {
       "type": "radio_button_grid",
       "name": "grid_default",
-      "parameter_list": "answer_list: @local.gridOptions"
+      "parameter_list": "options: @local.gridOptions"
     },
     {
       "type": "text",
@@ -25,12 +25,12 @@
     {
       "type": "radio_button_grid",
       "name": "grid_initial",
-      "parameter_list": "answer_list: @local.gridOptions; initial_selected_option_key: option_2"
+      "parameter_list": "options: @local.gridOptions; initial_selected_option_key: option_2"
     },
     {
       "type": "radio_button_grid",
       "name": "grid_object",
-      "parameter_list": "answer_list: @local.gridOptions; value_as_object: TRUE"
+      "parameter_list": "options: @local.gridOptions; value_as_object: TRUE"
     },
     {
       "type": "text",
@@ -40,41 +40,47 @@
     {
       "type": "radio_button_grid",
       "name": "grid_card",
-      "parameter_list": "answer_list: @local.gridOptions; variant: card"
+      "parameter_list": "options: @local.gridOptions; variant: card"
     },
     {
       "type": "radio_button_grid",
       "name": "grid_invalid_variant",
-      "parameter_list": "answer_list: @local.gridOptions; variant: Card"
+      "parameter_list": "options: @local.gridOptions; variant: Card"
     },
     {
       "name": "gridNumberOptions",
-      "value": "name: 1 | text: One; name: 2 | text: Two",
+      "value": "key: 1 | value: One; key: 2 | value: Two",
       "parameter_list": "value_type: list"
     },
     {
       "type": "radio_button_grid",
       "name": "grid_numbers",
-      "parameter_list": "answer_list: @local.gridNumberOptions"
+      "parameter_list": "options: @local.gridNumberOptions"
     },
     {
-      "name": "gridTextOptions",
-      "value": "name: a | text: A; name: b | text: B"
+      "name": "gridCustomOptions",
+      "value": "id: a | label: Custom A; id: b | label: Custom B",
+      "parameter_list": "value_type: list"
     },
     {
       "type": "radio_button_grid",
-      "name": "grid_text_options",
-      "parameter_list": "answer_list: @local.gridTextOptions"
+      "name": "grid_custom_keys",
+      "parameter_list": "options: @local.gridCustomOptions; options_key: id; options_value: label"
     },
     {
       "name": "gridImageOptions",
-      "value": "name: jasper | text: Jasper | image: images/jasper_1.jpg; name: no_image | text: No image",
+      "value": "key: jasper | value: Jasper | image_asset: images/jasper_1.jpg; key: no_image | value: No image",
       "parameter_list": "value_type: list"
     },
     {
       "type": "radio_button_grid",
       "name": "grid_circle",
-      "parameter_list": "answer_list: @local.gridImageOptions; variant: circle-icon"
+      "parameter_list": "options: @local.gridImageOptions; variant: circle-icon"
+    },
+    {
+      "type": "radio_button_grid",
+      "name": "grid_secondary",
+      "parameter_list": "options: @local.gridOptions; variant: flex secondary"
     }
   ]
 }
