@@ -19,10 +19,17 @@
       "parameter_list": "subtitles_src: video/test_video.vtt"
     },
     {
+      "type": "begin_display_group",
+      "name": "video_left_group",
+      "parameter_list": "direction: column; align: start"
+    },
+    {
       "type": "video",
       "name": "video_left",
-      "value": "video/test_video.mp4",
-      "parameter_list": "style: left"
+      "value": "video/test_video.mp4"
+    },
+    {
+      "type": "end_display_group"
     },
     {
       "type": "video",
