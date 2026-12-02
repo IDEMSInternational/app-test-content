@@ -21,7 +21,8 @@
     {
       "type": "round_button",
       "name": "round_asset_icon",
-      "parameter_list": "icon_asset: images/test_icon.svg; text: Start"
+      "value": "Start",
+      "parameter_list": "icon_asset: images/test_icon.svg"
     },
     {
       "type": "round_button",

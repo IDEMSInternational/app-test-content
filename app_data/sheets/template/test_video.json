@@ -29,21 +29,29 @@
         "value": {}
       },
       "parameter_list": {
-        "subtitles_src": "video/test_video.vtt"
+        "subtitles_asset": "video/test_video.vtt"
       },
       "_nested_name": "video_subtitles"
     },
     {
-      "type": "video",
-      "name": "video_left",
-      "value": "video/test_video.mp4",
-      "_translations": {
-        "value": {}
-      },
+      "type": "display_group",
+      "name": "video_left_group",
       "parameter_list": {
-        "style": "left"
+        "direction": "column",
+        "align": "start"
       },
-      "_nested_name": "video_left"
+      "rows": [
+        {
+          "type": "video",
+          "name": "video_left",
+          "value": "video/test_video.mp4",
+          "_translations": {
+            "value": {}
+          },
+          "_nested_name": "video_left_group.video_left"
+        }
+      ],
+      "_nested_name": "video_left_group"
     },
     {
       "type": "video",

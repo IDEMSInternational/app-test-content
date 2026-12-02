@@ -430,6 +430,59 @@
         }
       ],
       "_nested_name": "loop_state_accordion"
+    },
+    {
+      "type": "text",
+      "value": "## Multiple open sections",
+      "_translations": {
+        "value": {}
+      },
+      "name": "text_30",
+      "_nested_name": "text_30"
+    },
+    {
+      "type": "accordion",
+      "name": "multiple_accordion",
+      "parameter_list": {
+        "multiple": "true"
+      },
+      "rows": [
+        {
+          "type": "accordion_section",
+          "name": "multiple_first_section",
+          "value": "Section title 1",
+          "rows": [
+            {
+              "type": "text",
+              "name": "multiple_first_section_text",
+              "value": "This text appears in the first accordion section",
+              "_translations": {
+                "value": {}
+              },
+              "_nested_name": "multiple_accordion.multiple_first_section.multiple_first_section_text"
+            }
+          ],
+          "_nested_name": "multiple_accordion.multiple_first_section"
+        },
+        {
+          "type": "accordion_section",
+          "name": "multiple_second_section",
+          "value": "Section title 2",
+          "rows": [
+            {
+              "type": "text",
+              "name": "multiple_second_section_text",
+              "value": "This text appears in the second accordion section",
+              "_translations": {
+                "value": {}
+              },
+              "_nested_name": "multiple_accordion.multiple_second_section.multiple_second_section_text"
+            }
+          ],
+          "_nested_name": "multiple_accordion.multiple_second_section"
+        }
+      ],
+      "_nested_name": "multiple_accordion"
     }
   ],
   "_source": {

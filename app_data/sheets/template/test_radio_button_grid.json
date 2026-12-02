@@ -14,7 +14,7 @@
     },
     {
       "name": "gridOptions",
-      "value": "name: option_1 | text: Option 1; name: option_2 | text: Option 2; name: option_3 | text: Option 3",
+      "value": "key: option_1 | value: Option 1; key: option_2 | value: Option 2; key: option_3 | value: Option 3",
       "_translations": {
         "value": {}
       },
@@ -28,12 +28,12 @@
       "type": "radio_button_grid",
       "name": "grid_default",
       "parameter_list": {
-        "answer_list": "@local.gridOptions"
+        "options": "@local.gridOptions"
       },
       "_nested_name": "grid_default",
       "_dynamicFields": {
         "parameter_list": {
-          "answer_list": [
+          "options": [
             {
               "fullExpression": "@local.gridOptions",
               "matchedExpression": "@local.gridOptions",
@@ -45,7 +45,7 @@
       },
       "_dynamicDependencies": {
         "@local.gridOptions": [
-          "parameter_list.answer_list"
+          "parameter_list.options"
         ]
       }
     },
@@ -77,13 +77,13 @@
       "type": "radio_button_grid",
       "name": "grid_initial",
       "parameter_list": {
-        "answer_list": "@local.gridOptions",
+        "options": "@local.gridOptions",
         "initial_selected_option_key": "option_2"
       },
       "_nested_name": "grid_initial",
       "_dynamicFields": {
         "parameter_list": {
-          "answer_list": [
+          "options": [
             {
               "fullExpression": "@local.gridOptions",
               "matchedExpression": "@local.gridOptions",
@@ -95,7 +95,7 @@
       },
       "_dynamicDependencies": {
         "@local.gridOptions": [
-          "parameter_list.answer_list"
+          "parameter_list.options"
         ]
       }
     },
@@ -103,13 +103,13 @@
       "type": "radio_button_grid",
       "name": "grid_object",
       "parameter_list": {
-        "answer_list": "@local.gridOptions",
+        "options": "@local.gridOptions",
         "value_as_object": "TRUE"
       },
       "_nested_name": "grid_object",
       "_dynamicFields": {
         "parameter_list": {
-          "answer_list": [
+          "options": [
             {
               "fullExpression": "@local.gridOptions",
               "matchedExpression": "@local.gridOptions",
@@ -121,7 +121,7 @@
       },
       "_dynamicDependencies": {
         "@local.gridOptions": [
-          "parameter_list.answer_list"
+          "parameter_list.options"
         ]
       }
     },
@@ -153,13 +153,13 @@
       "type": "radio_button_grid",
       "name": "grid_card",
       "parameter_list": {
-        "answer_list": "@local.gridOptions",
+        "options": "@local.gridOptions",
         "variant": "card"
       },
       "_nested_name": "grid_card",
       "_dynamicFields": {
         "parameter_list": {
-          "answer_list": [
+          "options": [
             {
               "fullExpression": "@local.gridOptions",
               "matchedExpression": "@local.gridOptions",
@@ -171,7 +171,7 @@
       },
       "_dynamicDependencies": {
         "@local.gridOptions": [
-          "parameter_list.answer_list"
+          "parameter_list.options"
         ]
       }
     },
@@ -179,13 +179,13 @@
       "type": "radio_button_grid",
       "name": "grid_invalid_variant",
       "parameter_list": {
-        "answer_list": "@local.gridOptions",
+        "options": "@local.gridOptions",
         "variant": "Card"
       },
       "_nested_name": "grid_invalid_variant",
       "_dynamicFields": {
         "parameter_list": {
-          "answer_list": [
+          "options": [
             {
               "fullExpression": "@local.gridOptions",
               "matchedExpression": "@local.gridOptions",
@@ -197,13 +197,13 @@
       },
       "_dynamicDependencies": {
         "@local.gridOptions": [
-          "parameter_list.answer_list"
+          "parameter_list.options"
         ]
       }
     },
     {
       "name": "gridNumberOptions",
-      "value": "name: 1 | text: One; name: 2 | text: Two",
+      "value": "key: 1 | value: One; key: 2 | value: Two",
       "_translations": {
         "value": {}
       },
@@ -217,12 +217,12 @@
       "type": "radio_button_grid",
       "name": "grid_numbers",
       "parameter_list": {
-        "answer_list": "@local.gridNumberOptions"
+        "options": "@local.gridNumberOptions"
       },
       "_nested_name": "grid_numbers",
       "_dynamicFields": {
         "parameter_list": {
-          "answer_list": [
+          "options": [
             {
               "fullExpression": "@local.gridNumberOptions",
               "matchedExpression": "@local.gridNumberOptions",
@@ -234,47 +234,52 @@
       },
       "_dynamicDependencies": {
         "@local.gridNumberOptions": [
-          "parameter_list.answer_list"
+          "parameter_list.options"
         ]
       }
     },
     {
-      "name": "gridTextOptions",
-      "value": "name: a | text: A; name: b | text: B",
+      "name": "gridCustomOptions",
+      "value": "id: a | label: Custom A; id: b | label: Custom B",
       "_translations": {
         "value": {}
       },
+      "parameter_list": {
+        "value_type": "list"
+      },
       "type": "set_variable",
-      "_nested_name": "gridTextOptions"
+      "_nested_name": "gridCustomOptions"
     },
     {
       "type": "radio_button_grid",
-      "name": "grid_text_options",
+      "name": "grid_custom_keys",
       "parameter_list": {
-        "answer_list": "@local.gridTextOptions"
+        "options": "@local.gridCustomOptions",
+        "options_key": "id",
+        "options_value": "label"
       },
-      "_nested_name": "grid_text_options",
+      "_nested_name": "grid_custom_keys",
       "_dynamicFields": {
         "parameter_list": {
-          "answer_list": [
+          "options": [
             {
-              "fullExpression": "@local.gridTextOptions",
-              "matchedExpression": "@local.gridTextOptions",
+              "fullExpression": "@local.gridCustomOptions",
+              "matchedExpression": "@local.gridCustomOptions",
               "type": "local",
-              "fieldName": "gridTextOptions"
+              "fieldName": "gridCustomOptions"
             }
           ]
         }
       },
       "_dynamicDependencies": {
-        "@local.gridTextOptions": [
-          "parameter_list.answer_list"
+        "@local.gridCustomOptions": [
+          "parameter_list.options"
         ]
       }
     },
     {
       "name": "gridImageOptions",
-      "value": "name: jasper | text: Jasper | image: images/jasper_1.jpg; name: no_image | text: No image",
+      "value": "key: jasper | value: Jasper | image_asset: images/jasper_1.jpg; key: no_image | value: No image",
       "_translations": {
         "value": {}
       },
@@ -288,13 +293,13 @@
       "type": "radio_button_grid",
       "name": "grid_circle",
       "parameter_list": {
-        "answer_list": "@local.gridImageOptions",
+        "options": "@local.gridImageOptions",
         "variant": "circle-icon"
       },
       "_nested_name": "grid_circle",
       "_dynamicFields": {
         "parameter_list": {
-          "answer_list": [
+          "options": [
             {
               "fullExpression": "@local.gridImageOptions",
               "matchedExpression": "@local.gridImageOptions",
@@ -306,7 +311,33 @@
       },
       "_dynamicDependencies": {
         "@local.gridImageOptions": [
-          "parameter_list.answer_list"
+          "parameter_list.options"
+        ]
+      }
+    },
+    {
+      "type": "radio_button_grid",
+      "name": "grid_secondary",
+      "parameter_list": {
+        "options": "@local.gridOptions",
+        "variant": "flex secondary"
+      },
+      "_nested_name": "grid_secondary",
+      "_dynamicFields": {
+        "parameter_list": {
+          "options": [
+            {
+              "fullExpression": "@local.gridOptions",
+              "matchedExpression": "@local.gridOptions",
+              "type": "local",
+              "fieldName": "gridOptions"
+            }
+          ]
+        }
+      },
+      "_dynamicDependencies": {
+        "@local.gridOptions": [
+          "parameter_list.options"
         ]
       }
     }
