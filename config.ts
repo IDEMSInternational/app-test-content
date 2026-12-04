@@ -9,7 +9,7 @@ config.google_drive = {
 
 config.git = {
   content_repo: "https://github.com/IDEMSInternational/app-test-content",
-  content_tag_latest: "1.1.2",
+  content_tag_latest: "1.1.3",
 }
 
 // Override any app constants here
