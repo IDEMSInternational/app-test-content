@@ -371,6 +371,15 @@
         "url": "https://docs.google.com/spreadsheets/d/1Umq42m3Wm7QYRaDTrMWf-SJ-mmLqQQS7Zz3TfS2InH8"
       }
     },
+    "test_progress_bar": {
+      "flow_type": "template",
+      "flow_name": "test_progress_bar",
+      "_source": {
+        "name": "15StZK4ejasGm2ce5c2aULwROnOP_zBsQ",
+        "path": "components/progress_bar.xlsx",
+        "url": "https://docs.google.com/spreadsheets/d/1FzfzXhP-RtYL1tl-UkaDBO3dcVGsfOouocYA3tzpVCs"
+      }
+    },
     "test_query": {
       "flow_type": "template",
       "flow_name": "test_query",

@@ -1,0 +1,166 @@
+{
+  "flow_type": "template",
+  "flow_name": "test_progress_bar",
+  "status": "released",
+  "rows": [
+    {
+      "type": "text",
+      "value": "# Progress bar"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_basic",
+      "value": 40
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_colour",
+      "value": 60,
+      "style_list": "--progress-bar-color: var(--ion-color-secondary)"
+    },
+    {
+      "type": "text",
+      "value": "## Percentage"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_percentage",
+      "value": 0,
+      "parameter_list": "show_percentage: true"
+    },
+    {
+      "type": "begin_display_group",
+      "name": "percentage_buttons",
+      "parameter_list": "gap: 8px"
+    },
+    {
+      "type": "button",
+      "name": "set_percentage_50",
+      "value": "Set to 50",
+      "action_list": "click | set_local: progress_percentage: 50"
+    },
+    {
+      "type": "button",
+      "name": "set_percentage_100",
+      "value": "Set to 100",
+      "action_list": "click | set_local: progress_percentage: 100"
+    },
+    {
+      "type": "end_display_group"
+    },
+    {
+      "type": "text",
+      "value": "## Wheel"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_wheel",
+      "value": 25,
+      "parameter_list": "variant: wheel; show_percentage: true"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_wheel_complete",
+      "value": 100,
+      "parameter_list": "variant: wheel; show_percentage: true"
+    },
+    {
+      "type": "text",
+      "value": "## Actions"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_actions",
+      "value": 30,
+      "action_list": "on_progress: 20 | set_local: progress_20_value: Reached 20; on_progress: 50 | set_local: progress_50_value: Reached 50; completed | set_local: completed_value: Completed"
+    },
+    {
+      "type": "begin_display_group",
+      "name": "actions_buttons",
+      "parameter_list": "gap: 8px"
+    },
+    {
+      "type": "button",
+      "name": "set_actions_60",
+      "value": "Set to 60",
+      "action_list": "click | set_local: progress_actions: 60"
+    },
+    {
+      "type": "button",
+      "name": "set_actions_100",
+      "value": "Set to 100",
+      "action_list": "click | set_local: progress_actions: 100"
+    },
+    {
+      "type": "end_display_group"
+    },
+    {
+      "type": "text",
+      "name": "progress_20_value",
+      "value": "Not reached"
+    },
+    {
+      "type": "text",
+      "name": "progress_50_value",
+      "value": "Not reached"
+    },
+    {
+      "type": "text",
+      "name": "completed_value",
+      "value": "Not completed"
+    },
+    {
+      "type": "text",
+      "value": "## Animation"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_animated",
+      "value": 0,
+      "action_list": "completed | set_local: animated_completed_value: Completed",
+      "parameter_list": "duration: 1500; auto_play: true; show_percentage: true"
+    },
+    {
+      "type": "text",
+      "name": "animated_completed_value",
+      "value": "Not completed"
+    },
+    {
+      "type": "set_variable",
+      "name": "play_slow",
+      "value": true
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_slow",
+      "value": 20,
+      "parameter_list": "duration: 20000; auto_play: @local.play_slow; show_percentage: true"
+    },
+    {
+      "type": "begin_display_group",
+      "name": "slow_buttons",
+      "parameter_list": "gap: 8px"
+    },
+    {
+      "type": "button",
+      "name": "pause_slow",
+      "value": "Pause",
+      "action_list": "click | set_local: play_slow: false"
+    },
+    {
+      "type": "button",
+      "name": "play_slow_button",
+      "value": "Play",
+      "action_list": "click | set_local: play_slow: true"
+    },
+    {
+      "type": "end_display_group"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_hidden",
+      "value": 50,
+      "condition": false
+    }
+  ]
+}

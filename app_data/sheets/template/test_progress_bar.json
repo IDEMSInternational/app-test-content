@@ -1,0 +1,391 @@
+{
+  "flow_type": "template",
+  "flow_name": "test_progress_bar",
+  "status": "released",
+  "rows": [
+    {
+      "type": "text",
+      "value": "# Progress bar",
+      "_translations": {
+        "value": {}
+      },
+      "name": "text_2",
+      "_nested_name": "text_2"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_basic",
+      "value": 40,
+      "_nested_name": "progress_basic"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_colour",
+      "value": 60,
+      "style_list": [
+        "--progress-bar-color: var(--ion-color-secondary)"
+      ],
+      "_nested_name": "progress_colour"
+    },
+    {
+      "type": "text",
+      "value": "## Percentage",
+      "_translations": {
+        "value": {}
+      },
+      "name": "text_5",
+      "_nested_name": "text_5"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_percentage",
+      "value": 0,
+      "parameter_list": {
+        "show_percentage": "true"
+      },
+      "_nested_name": "progress_percentage"
+    },
+    {
+      "type": "display_group",
+      "name": "percentage_buttons",
+      "parameter_list": {
+        "gap": "8px"
+      },
+      "rows": [
+        {
+          "type": "button",
+          "name": "set_percentage_50",
+          "value": "Set to 50",
+          "_translations": {
+            "value": {}
+          },
+          "action_list": [
+            {
+              "trigger": "click",
+              "action_id": "set_local",
+              "args": [
+                "progress_percentage",
+                "50"
+              ],
+              "_raw": "click | set_local: progress_percentage: 50"
+            }
+          ],
+          "_nested_name": "percentage_buttons.set_percentage_50"
+        },
+        {
+          "type": "button",
+          "name": "set_percentage_100",
+          "value": "Set to 100",
+          "_translations": {
+            "value": {}
+          },
+          "action_list": [
+            {
+              "trigger": "click",
+              "action_id": "set_local",
+              "args": [
+                "progress_percentage",
+                "100"
+              ],
+              "_raw": "click | set_local: progress_percentage: 100"
+            }
+          ],
+          "_nested_name": "percentage_buttons.set_percentage_100"
+        }
+      ],
+      "_nested_name": "percentage_buttons"
+    },
+    {
+      "type": "text",
+      "value": "## Wheel",
+      "_translations": {
+        "value": {}
+      },
+      "name": "text_9",
+      "_nested_name": "text_9"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_wheel",
+      "value": 25,
+      "parameter_list": {
+        "variant": "wheel",
+        "show_percentage": "true"
+      },
+      "_nested_name": "progress_wheel"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_wheel_complete",
+      "value": 100,
+      "parameter_list": {
+        "variant": "wheel",
+        "show_percentage": "true"
+      },
+      "_nested_name": "progress_wheel_complete"
+    },
+    {
+      "type": "text",
+      "value": "## Actions",
+      "_translations": {
+        "value": {}
+      },
+      "name": "text_12",
+      "_nested_name": "text_12"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_actions",
+      "value": 30,
+      "action_list": [
+        {
+          "trigger": "on_progress",
+          "action_id": "set_local",
+          "args": [
+            "progress_20_value",
+            "Reached 20"
+          ],
+          "_raw": "on_progress: 20 | set_local: progress_20_value: Reached 20",
+          "trigger_args": [
+            "20"
+          ]
+        },
+        {
+          "trigger": "on_progress",
+          "action_id": "set_local",
+          "args": [
+            "progress_50_value",
+            "Reached 50"
+          ],
+          "_raw": "on_progress: 50 | set_local: progress_50_value: Reached 50",
+          "trigger_args": [
+            "50"
+          ]
+        },
+        {
+          "trigger": "completed",
+          "action_id": "set_local",
+          "args": [
+            "completed_value",
+            "Completed"
+          ],
+          "_raw": "completed | set_local: completed_value: Completed"
+        }
+      ],
+      "_nested_name": "progress_actions"
+    },
+    {
+      "type": "display_group",
+      "name": "actions_buttons",
+      "parameter_list": {
+        "gap": "8px"
+      },
+      "rows": [
+        {
+          "type": "button",
+          "name": "set_actions_60",
+          "value": "Set to 60",
+          "_translations": {
+            "value": {}
+          },
+          "action_list": [
+            {
+              "trigger": "click",
+              "action_id": "set_local",
+              "args": [
+                "progress_actions",
+                "60"
+              ],
+              "_raw": "click | set_local: progress_actions: 60"
+            }
+          ],
+          "_nested_name": "actions_buttons.set_actions_60"
+        },
+        {
+          "type": "button",
+          "name": "set_actions_100",
+          "value": "Set to 100",
+          "_translations": {
+            "value": {}
+          },
+          "action_list": [
+            {
+              "trigger": "click",
+              "action_id": "set_local",
+              "args": [
+                "progress_actions",
+                "100"
+              ],
+              "_raw": "click | set_local: progress_actions: 100"
+            }
+          ],
+          "_nested_name": "actions_buttons.set_actions_100"
+        }
+      ],
+      "_nested_name": "actions_buttons"
+    },
+    {
+      "type": "text",
+      "name": "progress_20_value",
+      "value": "Not reached",
+      "_translations": {
+        "value": {}
+      },
+      "_nested_name": "progress_20_value"
+    },
+    {
+      "type": "text",
+      "name": "progress_50_value",
+      "value": "Not reached",
+      "_translations": {
+        "value": {}
+      },
+      "_nested_name": "progress_50_value"
+    },
+    {
+      "type": "text",
+      "name": "completed_value",
+      "value": "Not completed",
+      "_translations": {
+        "value": {}
+      },
+      "_nested_name": "completed_value"
+    },
+    {
+      "type": "text",
+      "value": "## Animation",
+      "_translations": {
+        "value": {}
+      },
+      "name": "text_19",
+      "_nested_name": "text_19"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_animated",
+      "value": 0,
+      "action_list": [
+        {
+          "trigger": "completed",
+          "action_id": "set_local",
+          "args": [
+            "animated_completed_value",
+            "Completed"
+          ],
+          "_raw": "completed | set_local: animated_completed_value: Completed"
+        }
+      ],
+      "parameter_list": {
+        "duration": "1500",
+        "auto_play": "true",
+        "show_percentage": "true"
+      },
+      "_nested_name": "progress_animated"
+    },
+    {
+      "type": "text",
+      "name": "animated_completed_value",
+      "value": "Not completed",
+      "_translations": {
+        "value": {}
+      },
+      "_nested_name": "animated_completed_value"
+    },
+    {
+      "type": "set_variable",
+      "name": "play_slow",
+      "value": true,
+      "_nested_name": "play_slow"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_slow",
+      "value": 20,
+      "parameter_list": {
+        "duration": "20000",
+        "auto_play": "@local.play_slow",
+        "show_percentage": "true"
+      },
+      "_nested_name": "progress_slow",
+      "_dynamicFields": {
+        "parameter_list": {
+          "auto_play": [
+            {
+              "fullExpression": "@local.play_slow",
+              "matchedExpression": "@local.play_slow",
+              "type": "local",
+              "fieldName": "play_slow"
+            }
+          ]
+        }
+      },
+      "_dynamicDependencies": {
+        "@local.play_slow": [
+          "parameter_list.auto_play"
+        ]
+      }
+    },
+    {
+      "type": "display_group",
+      "name": "slow_buttons",
+      "parameter_list": {
+        "gap": "8px"
+      },
+      "rows": [
+        {
+          "type": "button",
+          "name": "pause_slow",
+          "value": "Pause",
+          "_translations": {
+            "value": {}
+          },
+          "action_list": [
+            {
+              "trigger": "click",
+              "action_id": "set_local",
+              "args": [
+                "play_slow",
+                false
+              ],
+              "_raw": "click | set_local: play_slow: false"
+            }
+          ],
+          "_nested_name": "slow_buttons.pause_slow"
+        },
+        {
+          "type": "button",
+          "name": "play_slow_button",
+          "value": "Play",
+          "_translations": {
+            "value": {}
+          },
+          "action_list": [
+            {
+              "trigger": "click",
+              "action_id": "set_local",
+              "args": [
+                "play_slow",
+                true
+              ],
+              "_raw": "click | set_local: play_slow: true"
+            }
+          ],
+          "_nested_name": "slow_buttons.play_slow_button"
+        }
+      ],
+      "_nested_name": "slow_buttons"
+    },
+    {
+      "type": "progress_bar",
+      "name": "progress_hidden",
+      "value": 50,
+      "condition": false,
+      "_nested_name": "progress_hidden"
+    }
+  ],
+  "_source": {
+    "name": "15StZK4ejasGm2ce5c2aULwROnOP_zBsQ",
+    "path": "components/progress_bar.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1FzfzXhP-RtYL1tl-UkaDBO3dcVGsfOouocYA3tzpVCs"
+  }
+}
